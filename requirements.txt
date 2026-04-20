@@ -1,0 +1,11 @@
+pydantic
+langchain
+fastapi
+loader
+langchain_openai
+streamlit 
+requests
+sentence_transformers
+pytest
+python-dotenv
+python-dotenv
